@@ -12,6 +12,13 @@ docs/RELEASING.md for the flow and `.github/release-please-config.json`
 for the commit-type → section mapping.
 -->
 
+## [0.4.12](https://github.com/Opus-Aether-AI/pine-transpiler/compare/v0.4.11...v0.4.12) (2026-11-29)
+
+
+### Fixed
+
+* restore Pine loop, history, array and session semantics ([#90](https://github.com/Opus-Aether-AI/pine-transpiler/issues/90)) ([e764ebc](https://github.com/Opus-Aether-AI/pine-transpiler/commit/e764ebc4c83eb0942d16c2aa47fb5b0e8e38112e))
+
 ## [0.4.11](https://github.com/Opus-Aether-AI/pine-transpiler/compare/v0.4.10...v0.4.11) (2026-06-23)
 
 
