@@ -12,6 +12,13 @@ docs/RELEASING.md for the flow and `.github/release-please-config.json`
 for the commit-type → section mapping.
 -->
 
+## [0.4.13](https://github.com/Opus-Aether-AI/pine-transpiler/compare/v0.4.12...v0.4.13) (2026-11-29)
+
+
+### Added
+
+* **tv-host:** add a reference host renderer for drawing events ([#92](https://github.com/Opus-Aether-AI/pine-transpiler/issues/92)) ([5f3b682](https://github.com/Opus-Aether-AI/pine-transpiler/commit/5f3b682936d2fc56d4f96e2a7da60f57c609ccc8))
+
 ## [0.4.12](https://github.com/Opus-Aether-AI/pine-transpiler/compare/v0.4.11...v0.4.12) (2026-11-29)
 
 
